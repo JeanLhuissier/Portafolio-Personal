@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio JL</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR FLOTANTE -->
+    <header class="navbar-custom navbar-fixed w-100">
+        <div class="container-fluid d-flex justify-content-between align-items-center py-3">
+
+            <!-- LOGO IZQUIERDA -->
+            <a href="#inicio" class="logo-jl">JeanLhuissier</a>
+
+            <!-- NAV DESKTOP DERECHA -->
+            <nav class="nav-desktop d-none d-md-flex align-items-center gap-4">
+
+                <a href="#inicio" class="gradient-text-animated navbar-link">
+                    JEAN L'HUISSIER | PORTAFOLIO DESARROLLADOR
+                </a>
+
+                <a href="#acerca" class="navbar-link">Acerca de mí</a>
+                <a href="#proyectos" class="navbar-link">Proyectos</a>
+                <a href="#contactos" class="navbar-link">Contacto</a>
+            </nav>
+
+            <!-- BOTÓN MOBILE -->
+            <button class="navbar-toggler d-md-none" type="button" data-bs-toggle="collapse" data-bs-target="#mobileMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+        </div>
+
+        <!-- MENU MOBILE -->
+        <div class="collapse d-md-none" id="mobileMenu">
+            <ul class="mobile-menu list-unstyled mt-3 p-3">
+                <li><a class="nav-link text-white" href="#acerca">Acerca de mí</a></li>
+                <li><a class="nav-link text-white" href="#proyectos">Proyectos</a></li>
+                <li><a class="nav-link text-white" href="#contactos">Contacto</a></li>
+            </ul>
+        </div>
+    </header>
+
+
+    <!-- INICIO -->
+    <section id="inicio" class="main-content fade-section">
+        <div class="browser-window">
+
+            <div class="borde-superior">
+                <span class="punto"></span><span class="punto"></span><span class="punto"></span>
+            </div>
+
+            <div class="cuadro">
+                <div>
+                    <h1 class="titulo-centro">DESARROLLADOR FULL STACK | JEAN L'HUISSIER </h1>
+                </div>
+                
+
+                <div class="links-contenedores">
+                    <a href="#acerca" class="neon-btn neon-magenta">Acerca <br> de mí</a>
+                    <a href="#proyectos" class="neon-btn neon-cyan">Proyectos</a>
+                    <a href="#contactos" class="neon-btn neon-yellow">Contactos</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ACERCA DE MÍ -->
+    <section id="acerca" class="section-container fade-section">
+        <h2>Acerca de mí</h2>
+
+        <p>
+            Soy <strong>Desarrollador Web Full Stack JavaScript (React/Node.js)</strong>
+            recién graduado de un Bootcamp intensivo. Manejo HTML, CSS, JavaScript,
+            Node.js, Express, APIs REST, con enfoque en código limpio y resolución de
+            problemas. Actualmente busco integrarme a mi primer equipo para aplicar mis habilidades en el desarrollo de aplicaciones web dinámicas y escalables.
+        </p>
+
+        <hr>
+
+        <h3 class="text-center mt-4 mb-3">Habilidades Técnicas</h3>
+
+        <ul class="habilidades-lista">
+            <li><strong>Lenguajes:</strong> JavaScript (ES6+), HTML5, CSS3, SQL</li>
+            <li><strong>Frontend:</strong> React.js (Hooks, Router), Redux / Context API</li>
+            <li><strong>Backend:</strong> Node.js, Express.js, RESTful APIs</li>
+            <li><strong>Bases de Datos:</strong> PostgreSQL, MySQL</li>
+            <li><strong>Herramientas:</strong> Git, GitHub, npm / yarn, Postman</li>
+            <li><strong>Entorno:</strong> Visual Studio Code</li>
+        </ul>
+    </section>
+
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="section-container fade-section">
+        <h2>Proyectos</h2>
+
+        <div class="proyectos-grid">
+
+            <div class="proyecto-card">
+                <h3>Simulador de compra </h3>
+                <p>Mi Tienda Online – Simulación de E-Commerce</p>
+                <a href="https://github.com/JeanLhuissier/Portafolio-.git" target="_blank">Ver Proyecto</a>
+            </div>
+
+            <div class="proyecto-card">
+                <h3>Tienda de Libreria  </h3>
+                <p>Aplicación Tienda Librería – API / Web</p>
+                <a href="proyecto2/index.html" target="_blank">Ver Proyecto</a>
+            </div>
+
+            <div class="proyecto-card">
+                <h3>En contuccion</h3>
+                <p> Proyectos futuros </p>
+                <a href="proyecto3/index.html" target="_blank">Ver Proyecto</a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CONTACTOS -->
+    <section id="contactos" class="section-container fade-section">
+        <h2>Contactos</h2>
+
+        <div class="contactos-grid">
+
+            <div class="contacto-card">
+                <h3>LinkedIn</h3>
+                <a class="contact-btn" href="https://www.linkedin.com/in/jlhuissier/" target="_blank">🔗 Ver Perfil</a>
+            </div>
+
+            <div class="contacto-card">
+                <h3>Correo</h3>
+                <a class="contact-btn" href="mailto:seones200@gmail.com">@ Enviar Email</a>
+            </div>
+
+            <div class="contacto-card">
+                <h3>GitHub</h3>
+                <a class="contact-btn" href="https://github.com/JeanLhuissier" target="_blank">🖥️ Ver Repos</a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 JL Developer — Portafolio Web</p>
+    </footer>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>

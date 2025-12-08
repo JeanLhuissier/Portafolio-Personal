@@ -1,0 +1,467 @@
+/* === FONDO GENERAL === */
+body {
+    background-image: url(assets/geek-photoshop-digital-art-pcb-circuit-board-3840x2400-6039.jpg);
+    background-repeat: repeat;
+    background-size: 600px;
+    background-attachment: fixed;
+    background-position: center;
+    margin: 0;
+    padding-top: 100px; /* espacio navbar fija */
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* ========================================= */
+/*              NAVBAR FLOTANTE              */
+/* ========================================= */
+
+.navbar-custom {
+    backdrop-filter: blur(10px);
+    background: rgba(0, 0, 0, 0.25);
+    border-bottom: 2px solid rgba(0,255,255,0.2);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 999;
+    transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+}
+
+/* Navbar se oscurece al hacer scroll */
+.navbar-custom.scrolled {
+    background: rgba(0, 0, 0, 0.55);
+    border-bottom-color: rgba(0,255,255,0.45);
+    box-shadow: 0 4px 12px rgba(0,255,255,0.25);
+}
+
+/* Navbar se oculta al bajar */
+.navbar-custom.hide {
+    transform: translateY(-100%);
+}
+
+/* Logo */
+.logo-jl {
+    font-size: 2.3rem;
+    letter-spacing: 2px;
+    color: #22d3ee;
+    text-decoration: none;
+}
+
+/* NAV desktop */
+.navbar-link {
+    font-size: 1.25rem;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.navbar-link:hover {
+    color: #22d3ee;
+    transform: scale(1.08);
+}
+
+/* Texto animado principal */
+.gradient-text-animated {
+    font-weight: 700;
+    font-size: 1.35rem;
+    background: linear-gradient(90deg, #009aff, #ff00cd, #b4ff00, #00eaff);
+    background-size: 400% 400%;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradMove 5s ease infinite;
+}
+
+@keyframes gradMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Menu móvil */
+.mobile-menu a {
+    display: block;
+    padding: 12px;
+    color: white;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+    text-decoration: none;
+    font-size: 1.3rem;
+    transition: .3s;
+}
+
+.mobile-menu a:hover {
+    color: cyan;
+    transform: scale(1.05);
+}
+
+/* ========================================= */
+/*           ANIMACIÓN SECCIONES FADE        */
+/* ========================================= */
+
+.fade-section {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.9s ease, transform 0.9s ease;
+}
+
+.fade-section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ========================================= */
+/*             SECCIONES GENERALES           */
+/* ========================================= */
+
+.section-container {
+    max-width: 900px;
+    margin: 100px auto;
+    padding: 40px 30px;
+    background-color: rgba(255,255,255,0.08);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    color: white;
+    box-shadow: 0 0 15px rgba(0,255,255,0.25);
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.section-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 2.3rem;
+}
+
+/* ========================================= */
+/*          BROWSER WINDOW (INICIO)          */
+/* ========================================= */
+
+.main-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 85vh;
+}
+
+.browser-window {
+    position: relative !important;
+    width: 60%;
+    max-width: 1000px;
+    min-height: 600px;
+    background-color: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+}
+
+.borde-superior {
+    display: flex;
+    align-items: center;
+    padding: 24px 15px;
+    background-color: rgba(255,255,255,0.1);
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.punto {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: #ff5f56;
+    margin-right: 5px;
+}
+
+.punto:nth-child(2) { background-color: #ffbd2e; }
+.punto:nth-child(3) { background-color: #27c93f; }
+
+.cuadro {
+    position: relative;
+    padding: 50px;
+    flex-grow: 1;
+}
+
+/* TÍTULO INICIO */
+.titulo-centro {
+    position: absolute;
+    top: 42%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 90%;
+    max-width: 800px;
+    text-align: center;
+    line-height: 1.1;
+    display: -webkit-box;
+    line-clamp: 2;    
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+
+    background: linear-gradient(90deg, #009aff, #ff00cd, #b4ff00, #00eaff);
+    background-size: 400% 400%;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradMove 5s ease infinite;
+}
+
+@media (min-width: 768px) {
+    .titulo-centro { font-size: 2.5rem; }
+}
+
+@media (min-width: 1024px) {
+    .titulo-centro { font-size: 3rem; }
+}
+
+/* ========================================= */
+/*         BOTONES NEÓN — ADAPTADOS          */
+/* ========================================= */
+
+.links-contenedores {
+    position: absolute;
+    bottom: 12%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+/* BASE */
+.neon-btn {
+    padding: 14px 32px;
+    min-width: 160px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-decoration: none;
+
+    border-radius: 50px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    position: relative;
+    color: white;
+    border: 2px solid transparent;
+
+    transition: 0.3s ease;
+    backdrop-filter: blur(3px);
+}
+
+/* MAGENTA */
+.neon-magenta {
+    border-color: #ff00cd;
+    box-shadow: 0 0 12px #ff00cd70;
+}
+.neon-magenta:hover {
+    box-shadow: 0 0 25px #ff00cd;
+    transform: scale(1.1);
+}
+
+/* CYAN */
+.neon-cyan {
+    border-color: #00eaff;
+    box-shadow: 0 0 12px #00eaff70;
+}
+.neon-cyan:hover {
+    box-shadow: 0 0 25px #00eaff;
+    transform: scale(1.1);
+}
+
+/* YELLOW-LIME */
+.neon-yellow {
+    border-color: #b4ff00;
+    box-shadow: 0 0 12px #b4ff0070;
+}
+.neon-yellow:hover {
+    box-shadow: 0 0 25px #b4ff00;
+    transform: scale(1.1);
+}
+/* ========================================= */
+/*                 PROYECTOS                 */
+/* ========================================= */
+.proyectos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.proyecto-card {
+    padding: 20px;
+    background-color: rgba(255,255,255,0.07);
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.15);
+}
+
+.proyecto-card h3 {
+    margin-bottom: 10px;
+}
+
+.proyecto-card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 18px;
+    border-radius: 50px;
+    border: 2px solid white;
+    text-decoration: none;
+    color: white;
+    transition: .3s;
+}
+
+.proyecto-card a:hover {
+    background-color: white;
+    color: black;
+}
+/* ========================================= */
+/*                 HABILIDADES               */
+/* ========================================= */
+
+.habilidades-lista {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    list-style: "⚙️  ";
+    padding-left: 20px;
+}
+
+/* ========================================= */
+/*                 CONTACTOS                 */
+/* ========================================= */
+
+.contactos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.contacto-card {
+    padding: 20px;
+    background-color: rgba(255,255,255,0.07);
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.15);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.contacto-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(0,255,255,0.4);
+}
+
+.contact-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 18px;
+    border-radius: 40px;
+    border: 2px solid white;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background-color: white;
+    color: black;
+}
+/* ========================================= */
+/*                   FOOTER                  */
+/* ========================================= */
+
+footer {
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 60px;
+
+    color: white;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+
+    background: rgba(0, 0, 0, 0.25);
+    border-top: 2px solid rgba(0,255,255,0.25);
+    backdrop-filter: blur(10px);
+}
+
+/* ========================================= */
+/*                RESPONSIVE                 */
+/* ========================================= */
+
+@media (max-width: 768px) {
+
+    .browser-window {
+        width: 90%;
+        min-height: 450px;
+    }
+
+    .titulo-centro {
+        font-size: 2.8rem;
+    }
+
+    .links-contenedores {
+        bottom: 25px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .navbar-link {
+        font-size: 1.1rem;
+    }
+
+    .gradient-text-animated {
+        font-size: 1.1rem;
+    }
+}
+
+/* ========================================= */
+/*     FIX RESPONSIVE PARA EL INICIO         */
+/* ========================================= */
+
+@media (max-width: 768px) {
+
+    /* El título vuelve al flujo normal */
+    .titulo-centro {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+
+        font-size: 2.2rem;
+        line-height: 1.2;
+        margin-top: 40px; 
+        margin-bottom: 40px;
+        line-clamp: unset; /* permite que el texto fluya sin cortar */
+    }
+
+    /* Los botones dejan de ser absolute (bajan solos) */
+    .links-contenedores {
+        position: relative;
+        bottom: auto;
+        left: auto;
+        transform: none;
+
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 10px;
+        margin-bottom: 30px;
+    }
+
+    /* Ajuste de la ventana */
+    .browser-window {
+        min-height: 550px; 
+    }
+
+    /* Botones más compactos */
+    .neon-btn {
+        font-size: 1.1rem;
+        padding: 12px 28px;
+        min-width: 140px;
+    }
+}
